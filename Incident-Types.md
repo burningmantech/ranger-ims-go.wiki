@@ -66,6 +66,8 @@
 
  * **Theft** — Reported property theft.
 
+ * **Theme Camp** — A theme camp was involved.  Includes anything of that should involve Placement.
+
  * **Transport** — Rangers requested to transport someone, eg. ESD discharged a patient and needs help getting them home.
 
  * **Vehicle / Assist** — Someone needed help with a vehicle, eg. jump start, lockout.
