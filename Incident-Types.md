@@ -24,7 +24,7 @@
 
  * **Eviction** — Any situation where a person is asked to leave the event or closure area.
 
- * **Fire** — Fire is called.  Generally means ESD Fire should be dispatched.
+ * **Fire** — Something is burning and/or ESD Fire was called.
 
  * **Found Child** — A child has been found.
 
@@ -36,4 +36,52 @@
 
  * **Junk** — This incident is garbage.  Ignore it.  Because we do not delete incidents, this type is used to filter out incidents that one may otherwise would want to delete.
 
- * 
+ * **LNT Compliance** — An LNT Compliance issue, such as a fuel spill.  Generally means that the LNT Compliance team should be notified.
+
+ * **Laser** — A laser was involved.
+
+ * **Law Enforcement** — Law enforcement was called.
+
+ * **Lost Child** — A child has been reported missing.
+
+ * **MOOP** — Matter Out of Place.
+
+ * **Mediation** — Rangers called to mediate a conflict.
+
+ * **Medical** — A medical incident and/or ESD Medical was called.
+
+ * **Mental Health** — A mental health incident and/or ESD CIT was called.
+
+ * **Missing Person** — A missing adult was reported.  Not for "be on the lookout" calls.
+
+ * **Notification** — A message (eg. a 911@ email) needs to be delivered to a participant.
+
+ * **Road Blocked** — A road is blocked, eg. by bikes or a vehicle.
+
+ * **SITE** — Incident involved the Ranger SITE (Logistics) team.
+
+ * **Sound Complaint** — Someone is complaining about sound.
+
+ * **Staff** — A staff member is the subject of the incident. Includes anything of interest to HR, if someone's manager was called, etc.
+
+ * **Theft** — Reported property theft.
+
+ * **Transport** — Rangers requested to transport someone, eg. ESD discharged a patient and needs help getting them home.
+
+ * **Vehicle / Assist** — Someone needed help with a vehicle, eg. jump start, lockout.
+
+ * **Vehicle / Mutant** — A mutant vehicle was involved.
+
+ * **Vehicle / Other** — Other vehicle issues.
+
+ * **Vehicle / Parking** — Someone parked someplace they should not have parked in.
+
+ * **Vehicle / Safety** — Unsafe operation of a vehicle.
+
+ * **Vehicle / Speeding** — Speeding vehicle.
+
+ * **Vehicle / Tow** — Captain Hook was dispatched.
+
+ * **Vehicle / Unlicensed** — Vehicle operated in BRC without a DMV license.
+
+ * **Vendor Escort** — Escort of a vendor into BRC requested by Gate (Point 1) staff and/or Placement. Typically only happens post-event.
