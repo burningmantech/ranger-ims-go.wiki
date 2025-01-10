@@ -1,89 +1,105 @@
 # IMS Incident Types
 
-  IMS incident types are used to classify incidents for reporting and search purposes.  The list of incident types currently used by Rangers in BRC is below.
+IMS incident types are used to classify incidents for reporting and search purposes.  The list of incident types currently used by Rangers in BRC is below.
 
-  Note that there are two special incident types which are used to *exclude* incidents from reporting.  These are "Admin" and "Junk".  See below for details.
+Note that there are two special incident types which are used to *exclude* incidents from reporting.  These are "Admin" and "Junk".  See below for details.
 
- * **Admin** — Administrative information; not an actual incident in the field.  Used for tracking informational calls such as "Tool is in a meeting until 1500" or other administrative details that are relevant to IMS users but not an actual incident.  These incidents are excluded from reporting.
+* **007** - The incident involved a 007 call. This may or may not have resulted in an eviction (see the Evicted type on this page).
 
- * **Aggressive Participant** — A participant is or is potentially violent.
+* **Admin** — Administrative information; not an actual incident in the field.  Used for tracking informational calls such as "Tool is in a meeting until 1500" or other administrative details that are relevant to IMS users but not an actual incident. This also includes things like tech outages.  These incidents are excluded from reporting.
 
- * **Animal** — An animal is involved.
+* **Aggressive Participant** — A participant is potentially or actually violent.
 
- * **Art** — An art project (either an art piece, or a member of an art project) is involved.
+* **Animal** — An animal is involved.
 
- * **Art Safety** — A safety concern is raised regarding an art project.
+* **Art** — An art project (either an art piece, or a member of an art project) is involved. This is an incident that may be of interest to the art department.
 
- * **Assault / Domestic** — Possible domestic violence.  Any physical violence between two parties in a domestic relationship.
+* **Art Safety** — A safety concern is raised regarding an art project.
 
- * **Assault / Other** — Other types of assault.
+* **Drone** — A drone is involved.
 
- * **Assault / Sexual** — Sexual assault.  Any unwanted physical contact of a sexual nature.  Note that while the legal definition may be considerably more strict (it is in Nevada), we still classify all sexual contact with this type.
+* **DPW / NVO Ranger** - For incidents where a DPW Ranger is requested or deployed.
 
- * **Drone** — A drone is involved.
+* **Evicted** — Any situation where a person is asked to leave the event or closure area.
 
- * **Eviction** — Any situation where a person is asked to leave the event or closure area.
+* **Fire** — Something is burning and/or ESD Fire was called.
 
- * **Fire** — Something is burning and/or ESD Fire was called.
+* **Found Child** — A child has been found.
 
- * **Found Child** — A child has been found.
+* **Gate** — Gate is involved; incident happened at Gate or involved Gate operations.
 
- * **Gate** — Gate is involved; incident happened at Gate or involved Gate operations.
+* **Green Dot / Field** — A Green Dot Ranger is requested in BRC.
 
- * **Green Dot / Field** — A Green Dot Ranger is requested in BRC.
+* **Green Dot / Sanctuary** — Someone was sent to Sanctuary.
 
- * **Green Dot / Sanctuary** — Someone was sent to Sanctuary.
+* **Junk** — This incident is garbage or is a duplicate of another incident.  Ignore it.  Because we do not delete incidents, this type is used to filter out incidents that one may otherwise would want to delete.
 
- * **Junk** — This incident is garbage.  Ignore it.  Because we do not delete incidents, this type is used to filter out incidents that one may otherwise would want to delete.
+* **LNT Compliance** — An Leave No Trace Compliance issue, such as a fuel spill.  Generally means that the LNT Compliance team should be notified.
 
- * **LNT Compliance** — An LNT Compliance issue, such as a fuel spill.  Generally means that the LNT Compliance team should be notified.
+* **Laser** — A laser was involved.
 
- * **Laser** — A laser was involved.
+* **Law Enforcement** — Law enforcement was called.
 
- * **Law Enforcement** — Law enforcement was called.
+* **Law Enforcement / Arrest** - Someone was arrested.
 
- * **Lost Child** — A child has been reported missing.
+* **Law Enforcement / Unresolved** - Rangers are waiting on Law Enforcement to take some requested action.
 
- * **MOOP** — Matter Out of Place.
+* **Lost Child** — A child has been reported missing.
 
- * **Mediation** — Rangers called to mediate a conflict.
+* **MOOP** — Matter Out of Place.
 
- * **Medical** — A medical incident and/or ESD Medical was called.
+* **Mediation** — Rangers called to mediate a conflict.
 
- * **Mental Health** — A mental health incident and/or ESD CIT was called.
+* **Medical** — A medical incident and/or ESD Medical was called.
 
- * **Missing Person** — A missing adult was reported.  Not for "be on the lookout" calls.
+* **Mental Health** — A mental health incident and/or ESD CIT was called.
 
- * **Notification** — A message (eg. a 911@ email) needs to be delivered to a participant.
+* **Missing Person** — A missing adult was reported.  Not for "be on the lookout" calls.
 
- * **Road Blocked** — A road is blocked, eg. by bikes or a vehicle.
+* **Notification** — A message (eg. a 911@ email) needs to be delivered to a participant.
 
- * **SITE** — Incident involved the Ranger SITE (Logistics) team.
+* **Road Blocked** — A road is blocked, eg. by bikes or a vehicle.
 
- * **Sound Complaint** — Someone is complaining about sound.
+* **Security / Off-Playa Transport** - Security escorted someone off-playa.
 
- * **Staff** — A staff member is the subject of the incident. Includes anything of interest to HR, if someone's manager was called, etc.
+* **Security / On Site** - Security is on-site.
 
- * **Theft** — Reported property theft.
+* **Sedated** - Someone had to be medically sedated.
 
- * **Theme Camp** — A theme camp was involved.  Includes anything of that should involve Placement.
+* **SITE** - Incident involved the Ranger SITE (Logistics) team.
 
- * **Transport** — Rangers requested to transport someone, eg. ESD discharged a patient and needs help getting them home.
+* **Sound Complaint** — Someone is complaining about sound.
 
- * **Vehicle / Assist** — Someone needed help with a vehicle, eg. jump start, lockout.
+* **Staff** — A staff member is the subject of the incident. Includes anything of interest to HR, if someone's manager was called, etc.
 
- * **Vehicle / Mutant** — A mutant vehicle was involved.
+* **Theft** — Reported property theft.
 
- * **Vehicle / Other** — Other vehicle issues.
+* **Theme Camp** — A theme camp was involved.  Includes anything of that should involve Placement.
 
- * **Vehicle / Parking** — Someone parked someplace they should not have parked in.
+* **Transport** — Rangers requested to transport someone, eg. ESD discharged a patient and needs help getting them home.
 
- * **Vehicle / Safety** — Unsafe operation of a vehicle.
+* **Vehicle / Assist** — Someone needed help with a vehicle, eg. jump start, lockout.
 
- * **Vehicle / Speeding** — Speeding vehicle.
+* **Vehicle / Mutant** — A mutant vehicle was involved.
 
- * **Vehicle / Tow** — Captain Hook was dispatched.
+* **Vehicle / Other** — Other vehicle issues.
 
- * **Vehicle / Unlicensed** — Vehicle operated in BRC without a DMV license.
+* **Vehicle / Parking** — Someone parked someplace they should not have parked in.
 
- * **Vendor Escort** — Escort of a vendor into BRC requested by Gate (Point 1) staff and/or Placement. Typically only happens post-event.
+* **Vehicle / Safety** — Unsafe operation of a vehicle.
+
+* **Vehicle / Speeding** — Speeding vehicle.
+
+* **Vehicle / Tow** — Captain Hook was dispatched.
+
+* **Vehicle / Unlicensed** — Vehicle operated in BRC without a DMV license.
+
+* **Vendor Escort** — Escort of a vendor into BRC requested by Gate (Point 1) staff and/or Placement. Typically only happens post-event.
+
+* **Violence / Domestic** — Possible domestic violence.  Any physical violence between two parties in a domestic relationship.
+
+* **Violence / Other** — Other types of assault.
+
+* **Violence / Sexual** — Sexual violence or sexual assault. This includes any unwanted physical contact of a sexual nature.  Note that while the legal definition may be considerably more strict (it is in Nevada), we still classify all sexual contact with this type.
+
+* **Wellness Check** - Rangers were requested for a wellness check on a participant.
