@@ -1,6 +1,6 @@
 # IMS Incident Types
 
-IMS incident types are used to classify incidents for reporting and search purposes.  The list of incident types currently used by Rangers in BRC is below.
+IMS incident types are used to classify incidents for reporting and search purposes.  The current(ish) list of incident types used by Rangers in BRC is below.
 
 Note that there are two special incident types which are used to *exclude* incidents from reporting.  These are "Admin" and "Junk".  See below for details.
 
