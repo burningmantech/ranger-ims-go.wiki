@@ -1,0 +1,30 @@
+# New features in IMS for 2025
+
+We're been busily working to make IMS better for 2025. Here are some highlights:
+
+Features:
+
+* Dark mode: toggle between light and dark themes as preferred.
+* Striking: any user report entry can be "stricken" to hide is from view. This is desirable for text that's inaccurate and not useful for readers of an incident.
+* Incident type filtering: the Incidents page can be filtered to a particular Incident Type.
+* Field Reports: "Incident Reports" are renamed "Field Reports", to distinguish them better from Incidents.
+* Regular expressions: the Incidents and Field Reports pages now support regexps. Go to the page then press "?" for details.
+* Easier Ranger handle entry: there are now text fields for adding Rangers to an Incident. This replaces the unpopular select dropdown.
+* Hidden generated/stricken text: all those verbose Incident history text entries are hidden unless a checkbox is ticked to show them.
+* Priority: the Incident "priority" field has been removed, due to lack of use.
+* FR-to-incident: a new Incident can now be created from a Field Report with one click.
+* Unicode: added full Unicode support 😃.
+* Time zones: all times in IMS now show time zones, either on the page itself or when hovered over.
+* Printouts: pages in IMS now look reasonable when printed (to PDF or printer). Prefer light mode when printing.
+* No JavaScript alerts: removed all the things that could create JavaScript alert popups.
+
+Bug fixes:
+
+* Resolved the old "no more than 6 open tabs" limitation.
+* Fixed a bug that made sessions last no more than one hour. Now sessions should last a whole shift.
+* Sorted the "Add Field Reports" select options to make them easier to navigate.
+
+Performance:
+
+* Improved client-side data refreshes in many ways, making everything faster and more reliable.
+* Made data loads in the server more efficient too, e.g. with batched DB lookups.
