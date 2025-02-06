@@ -18,7 +18,7 @@ Features:
 * **Unicode**: added full Unicode support 😃.
 * **Time zones**: all times in IMS now show time zones, either on the page itself or when hovered over.
 * **Printouts**: pages in IMS now look reasonable when printed (to PDF or printer). Prefer light mode when printing.
-* **No JavaScript alerts**: removed all the things that could create JavaScript alert popups.
+* **JavaScript alerts**: removed all the things that could create JavaScript alert popups. Instead we put error messages on the pages.
 
 Bug fixes:
 
