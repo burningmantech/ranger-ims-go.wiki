@@ -30,3 +30,5 @@ Performance:
 
 * Improved client-side data refreshes in many ways, making everything faster and more reliable.
 * Made data loads in the server more efficient too, e.g. with batched DB lookups.
+
+For more detailed information about what we've been up to, see the repository's [CHANGELOG](https://github.com/burningmantech/ranger-ims-server/blob/master/CHANGELOG.md).
