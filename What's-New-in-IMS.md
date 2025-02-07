@@ -6,9 +6,9 @@ Features:
 
 * **Press ? for help**: most pages in IMS now have help modals. Press "?" to make the help modal pop up.
 * **Dark mode**: toggle between light and dark themes as preferred.
-* **Striking**: any user report entry can be "stricken" to hide it from view. This is desirable for text that's inaccurate and not useful for readers of an incident.
+* **Striking**: any user report entry can be "stricken" to hide it from view. This is desirable for text that is inaccurate and not useful for readers of an incident.
 * **Incident type filtering**: the Incidents page can be filtered to any number of chosen Incident Types.
-* **Incident type descriptions**: there's now a little help link on Incident Types with descriptions for what each type means.
+* **Incident type descriptions**: there's now a help link next to the Incident Types header, which leads to descriptions of the many Incident Types.
 * **Field Reports**: "Incident Reports" are renamed "Field Reports", to distinguish them better from Incidents.
 * **Regular expressions**: the Incidents and Field Reports pages now support regexps. Go to the page then press "?" for details.
 * **Easier Ranger handle entry**: there are now text fields for adding Rangers to an Incident. This replaces the unpopular select dropdown.
