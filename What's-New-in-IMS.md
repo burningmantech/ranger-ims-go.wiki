@@ -11,7 +11,7 @@ Features:
 * **Incident type descriptions**: there's now a help link next to the Incident Types header, which leads to descriptions of the many Incident Types.
 * **Field Reports**: "Incident Reports" are renamed "Field Reports", to distinguish them better from Incidents.
 * **Regular expressions**: the Incidents and Field Reports pages now support regexps. Go to the page then press "?" for details.
-* **Easier Ranger handle entry**: there are now text fields for adding Rangers to an Incident. This replaces the unpopular select dropdown.
+* **Easier Ranger handle entry**: there are now text fields for adding Rangers to an Incident, replacing the select dropdown. Also these link to Clubhouse profiles.
 * **Generated text hidden by default**: all those verbose Incident history text entries are hidden unless a checkbox is ticked to show them.
 * **Priority**: the Incident "priority" field has been removed, due to lack of use.
 * **FR-to-incident**: a new Incident can now be created from a Field Report with one click.
