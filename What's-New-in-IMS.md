@@ -6,6 +6,7 @@ Features:
 
 * **Press ? for help**: most pages in IMS now have help modals showing (new) keyboard shortcuts. Press "?" to make the help modal pop up.
 * **Dark mode**: toggle between light and dark themes as preferred.
+* **Email login**: log in with your email address rather than your Ranger handle.
 * **Striking**: any user report entry can be "stricken" to hide it from view. This is desirable for text that is inaccurate and not useful for readers of an incident.
 * **Incident type filtering**: the Incidents page can be filtered to any number of chosen Incident Types.
 * **Incident type descriptions**: there's now a help link next to the Incident Types header, which leads to descriptions of the many Incident Types.
