@@ -1,4 +1,4 @@
-# New features in IMS for 2025
+# What's New in IMS for 2025
 
 We're been busily working to make IMS better for 2025. Here are some highlights:
 
