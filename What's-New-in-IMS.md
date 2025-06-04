@@ -5,6 +5,7 @@ We're been busily working to make IMS better for 2025. Here are some highlights:
 Features:
 
 * **Press ? for help**: most pages in IMS now have help modals showing (new) keyboard shortcuts. Press "?" to make the help modal pop up.
+* **File attachments**: you can now upload and view files on Incidents and Field Reports.
 * **Dark mode**: toggle between light and dark themes as preferred.
 * **Email login**: log in with your email address rather than your Ranger handle.
 * **Striking**: any user report entry can be "stricken" to hide it from view. This is desirable for text that is inaccurate and not useful for readers of an incident.
