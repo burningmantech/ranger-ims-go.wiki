@@ -10,6 +10,7 @@ Features:
 * **Email login**: log in with your email address rather than your Ranger handle.
 * **Striking**: any user report entry can be "stricken" to hide it from view. This is desirable for text that is inaccurate and not useful for readers of an incident.
 * **Incident type filtering**: the Incidents page can be filtered to any number of chosen Incident Types.
+* **Incident start times**: Incident start times are now mutable. Hit the edit button next to a start time on the Incident page to override it.
 * **Incident type descriptions**: there's now a help link next to the Incident Types header, which leads to descriptions of the many Incident Types.
 * **Field Reports**: "Incident Reports" are renamed "Field Reports", to distinguish them better from Incidents.
 * **Regular expressions**: the Incidents and Field Reports pages now support regexps. Go to the page then press "?" for details.
