@@ -22,4 +22,4 @@ An Incident tracks some related series of events on-playa that are relevant to K
 
 ## Found a bug? Got a feature request?
 
-File an [issue here](https://github.com/burningmantech/ranger-ims-server/issues) or [email the Tech Cadre](https://ranger-clubhouse.burningman.org/me/directory).
+File an [issue here](https://github.com/burningmantech/ranger-ims-go/issues) or [email the Tech Cadre](https://ranger-clubhouse.burningman.org/me/directory).
