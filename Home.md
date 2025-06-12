@@ -1,1 +1,1 @@
-Welcome to the ranger-ims-server wiki!
+Welcome to the ranger-ims-go wiki!
